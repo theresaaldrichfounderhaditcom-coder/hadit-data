@@ -2,10 +2,39 @@
  "title": "VA OIG Healthcare Facility Inspections",
  "source": "VA Office of Inspector General, Healthcare Facility Inspection reports (vaoig.gov)",
  "compiledBy": "HadIt.com",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "coverage": "Every Healthcare Facility Inspection report OIG has published since the program began on 2024-09-24",
  "notes": "Recommendation text and status are OIG's own, read from each report page. Issue tags are HadIt labels applied to OIG's formal recommendations.",
  "reports": [
+  {
+   "facility": "VA Butler Healthcare System",
+   "city": "Butler",
+   "state": "PA",
+   "date": "2026-12-02",
+   "reportNumber": "26-00035-21",
+   "url": "https://www.vaoig.gov/reports/healthcare-facility-inspection/healthcare-facility-inspection-va-butler-healthcare-system",
+   "domains": [
+    "Environment of care"
+   ],
+   "themes": [
+    "Cleanliness/infection control",
+    "Medication storage/labeling"
+   ],
+   "recs": [
+    {
+     "n": 1,
+     "status": "open",
+     "closed": null,
+     "text": "The Executive Director and chief of environmental management maintain a clean and sanitary environment in soiled utility rooms, including unimpeded access to handwashing stations, in compliance with the Joint Commission standard, Infection Prevention and Control 06.01.01."
+    },
+    {
+     "n": 2,
+     "status": "open",
+     "closed": null,
+     "text": "The Executive Director and chief of pharmacy maintain a universal list of high-alert medications used throughout the facility, properly label high-alert medications, store them in automated medication dispensers, and educate relevant staff on any policy or process changes."
+    }
+   ]
+  },
   {
    "facility": "VA Northern Indiana Healthcare System",
    "city": "Marion",
@@ -2089,8 +2118,8 @@
     },
     {
      "n": 4,
-     "status": "open",
-     "closed": null,
+     "status": "closed",
+     "closed": "12/1/2026",
      "text": "The Chief of Staff ensures staff establish written service-level workflows for the communication of test results."
     }
    ]
