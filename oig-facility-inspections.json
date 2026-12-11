@@ -2,10 +2,38 @@
  "title": "VA OIG Healthcare Facility Inspections",
  "source": "VA Office of Inspector General, Healthcare Facility Inspection reports (vaoig.gov)",
  "compiledBy": "HadIt.com",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "coverage": "Every Healthcare Facility Inspection report OIG has published since the program began on 2024-09-24",
  "notes": "Recommendation text and status are OIG's own, read from each report page. Issue tags are HadIt labels applied to OIG's formal recommendations.",
  "reports": [
+  {
+   "facility": "VA Hines Healthcare System",
+   "city": "Hines",
+   "state": "IL",
+   "date": "2026-12-10",
+   "reportNumber": "26-00066-28",
+   "url": "https://www.vaoig.gov/reports/healthcare-facility-inspection/healthcare-facility-inspection-va-hines-healthcare-system",
+   "domains": [
+    "Patient safety"
+   ],
+   "themes": [
+    "Test result communication"
+   ],
+   "recs": [
+    {
+     "n": 1,
+     "status": "open",
+     "closed": null,
+     "text": "The Medical Center Director takes appropriate actions to update the facility’s policy to include all elements required by Veterans Health Administration Directive 1088(1), Communicating Test Results to Providers and Patients ."
+    },
+    {
+     "n": 2,
+     "status": "open",
+     "closed": null,
+     "text": "The Chief of Staff and Associate Director for Patient Care Services oversee updates to service-level workflows so they include all elements required by Veterans Health Administration Directive 1088(1), Communicating Test Results to Providers and Patients."
+    }
+   ]
+  },
   {
    "facility": "VA Butler Healthcare System",
    "city": "Butler",
